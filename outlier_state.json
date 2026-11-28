@@ -417,8 +417,8 @@
     },
     "txKBbAF9VgM": {
       "notified": true,
-      "score": 3.31,
-      "ts": "2026-11-28T13:52:18+00:00"
+      "score": 7.08,
+      "ts": "2026-11-28T21:31:29+00:00"
     },
     "uaBITnxPLUM": {
       "notified": false,
@@ -457,6 +457,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-11-28",
-  "last_publish_utc": "2026-11-28T13:52:18+00:00",
+  "last_publish_utc": "2026-11-28T21:31:29+00:00",
   "version": 2
 }
