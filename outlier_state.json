@@ -175,6 +175,11 @@
       "score": 2.64,
       "ts": "2026-11-20T00:50:46+00:00"
     },
+    "NgDX0wHJazk": {
+      "notified": true,
+      "score": 4.99,
+      "ts": "2026-12-05T09:31:25+00:00"
+    },
     "NiamMLTjXJI": {
       "notified": true,
       "score": 5.19,
@@ -244,11 +249,6 @@
       "notified": true,
       "score": 15.44,
       "ts": "2026-10-18T12:42:23+00:00"
-    },
-    "Wi6IxygCqYY": {
-      "notified": true,
-      "score": 12.35,
-      "ts": "2026-10-06T02:40:58+00:00"
     },
     "WjNhm3POGzI": {
       "notified": true,
@@ -426,7 +426,7 @@
       "ts": "2026-10-13T08:56:06+00:00"
     }
   },
-  "last_heartbeat_ist_date": "2026-12-04",
-  "last_publish_utc": "2026-12-05T01:11:20+00:00",
+  "last_heartbeat_ist_date": "2026-12-05",
+  "last_publish_utc": "2026-12-05T09:31:25+00:00",
   "version": 2
 }
