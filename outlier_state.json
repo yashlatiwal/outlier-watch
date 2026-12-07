@@ -345,11 +345,6 @@
       "score": 13.88,
       "ts": "2026-10-12T10:13:01+00:00"
     },
-    "x4rXKdplYvg": {
-      "notified": false,
-      "score": 4.07,
-      "ts": "2026-10-08T00:18:27+00:00"
-    },
     "xxVClrJ_ef8": {
       "notified": true,
       "score": 5.76,
@@ -371,7 +366,7 @@
       "ts": "2026-10-13T08:56:06+00:00"
     }
   },
-  "last_heartbeat_ist_date": "2026-12-06",
-  "last_publish_utc": "2026-12-06T23:54:39+00:00",
+  "last_heartbeat_ist_date": "2026-12-07",
+  "last_publish_utc": "2026-12-07T06:13:47+00:00",
   "version": 2
 }
