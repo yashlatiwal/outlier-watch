@@ -20,11 +20,6 @@
       "score": 4.16,
       "ts": "2026-11-29T11:29:05+00:00"
     },
-    "5cmQEgcgamw": {
-      "notified": true,
-      "score": 21.36,
-      "ts": "2026-10-11T19:54:25+00:00"
-    },
     "5lfrAd2YA3o": {
       "notified": true,
       "score": 3.05,
@@ -85,6 +80,11 @@
       "score": 6.59,
       "ts": "2026-10-20T03:24:13+00:00"
     },
+    "Gn_rzpqDFgw": {
+      "notified": false,
+      "score": 4.37,
+      "ts": "2026-12-11T01:04:42+00:00"
+    },
     "GtLEIRG4R14": {
       "notified": true,
       "score": 5.22,
@@ -95,20 +95,10 @@
       "score": 9.48,
       "ts": "2026-11-20T23:15:31+00:00"
     },
-    "H2tfgtOiwrg": {
-      "notified": false,
-      "score": 4.33,
-      "ts": "2026-10-11T23:26:29+00:00"
-    },
     "KGspzgWPsU8": {
       "notified": true,
       "score": 2.9,
       "ts": "2026-11-07T16:05:35+00:00"
-    },
-    "Kdoh52ARg6M": {
-      "notified": true,
-      "score": 2.57,
-      "ts": "2026-10-11T19:54:25+00:00"
     },
     "LUjHbhv3pyQ": {
       "notified": true,
@@ -270,11 +260,6 @@
       "score": 12.58,
       "ts": "2026-11-07T09:54:17+00:00"
     },
-    "hAxvISlZsh4": {
-      "notified": true,
-      "score": 4.76,
-      "ts": "2026-10-11T15:52:04+00:00"
-    },
     "i90eIxvXwIM": {
       "notified": true,
       "score": 3.17,
@@ -347,6 +332,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-10",
-  "last_publish_utc": "2026-12-10T07:48:19+00:00",
+  "last_publish_utc": "2026-12-11T01:04:42+00:00",
   "version": 2
 }
