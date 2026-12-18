@@ -1,5 +1,10 @@
 {
   "alerted": {
+    "05DjiiPtgxE": {
+      "notified": true,
+      "score": 20.03,
+      "ts": "2026-12-18T19:28:33+00:00"
+    },
     "0bGDpNrZH5s": {
       "notified": false,
       "score": 3.69,
@@ -280,6 +285,11 @@
       "score": 5.43,
       "ts": "2026-11-04T21:23:39+00:00"
     },
+    "xlp9EP8zrf8": {
+      "notified": true,
+      "score": 2.57,
+      "ts": "2026-12-18T19:28:33+00:00"
+    },
     "xxVClrJ_ef8": {
       "notified": true,
       "score": 5.76,
@@ -297,6 +307,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-18",
-  "last_publish_utc": "2026-12-18T14:39:58+00:00",
+  "last_publish_utc": "2026-12-18T19:28:33+00:00",
   "version": 2
 }
