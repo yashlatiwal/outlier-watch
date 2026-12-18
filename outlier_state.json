@@ -289,9 +289,14 @@
       "notified": true,
       "score": 3.63,
       "ts": "2026-11-08T17:12:11+00:00"
+    },
+    "zmfgxAQYcN8": {
+      "notified": true,
+      "score": 27.8,
+      "ts": "2026-12-18T14:39:58+00:00"
     }
   },
   "last_heartbeat_ist_date": "2026-12-18",
-  "last_publish_utc": "2026-12-18T07:48:03+00:00",
+  "last_publish_utc": "2026-12-18T14:39:58+00:00",
   "version": 2
 }
