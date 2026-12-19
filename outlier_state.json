@@ -90,11 +90,6 @@
       "score": 2.67,
       "ts": "2026-11-25T21:54:18+00:00"
     },
-    "M7SpsV-bACc": {
-      "notified": false,
-      "score": 5.54,
-      "ts": "2026-10-20T14:05:49+00:00"
-    },
     "MuHl3WLEpoE": {
       "notified": false,
       "score": 4.56,
@@ -302,6 +297,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-19",
-  "last_publish_utc": "2026-12-19T13:50:38+00:00",
+  "last_publish_utc": "2026-12-19T18:05:43+00:00",
   "version": 2
 }
