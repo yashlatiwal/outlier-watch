@@ -60,11 +60,6 @@
       "score": 4.47,
       "ts": "2026-11-21T19:55:33+00:00"
     },
-    "GUoZsUwyFbI": {
-      "notified": true,
-      "score": 6.59,
-      "ts": "2026-10-20T03:24:13+00:00"
-    },
     "Gn_rzpqDFgw": {
       "notified": false,
       "score": 4.37,
@@ -306,7 +301,7 @@
       "ts": "2026-12-18T14:39:58+00:00"
     }
   },
-  "last_heartbeat_ist_date": "2026-12-18",
-  "last_publish_utc": "2026-12-19T01:58:34+00:00",
+  "last_heartbeat_ist_date": "2026-12-19",
+  "last_publish_utc": "2026-12-19T07:40:21+00:00",
   "version": 2
 }
