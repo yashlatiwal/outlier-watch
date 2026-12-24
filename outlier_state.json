@@ -25,6 +25,11 @@
       "score": 5.22,
       "ts": "2026-12-22T17:23:25+00:00"
     },
+    "AnxZNt7Jr3w": {
+      "notified": true,
+      "score": 2.55,
+      "ts": "2026-12-24T09:07:58+00:00"
+    },
     "B7T7-Crwx-o": {
       "notified": false,
       "score": 5.09,
@@ -150,6 +155,11 @@
       "score": 3.59,
       "ts": "2026-11-10T01:58:49+00:00"
     },
+    "R0osgZ-TY-g": {
+      "notified": true,
+      "score": 9.55,
+      "ts": "2026-12-24T09:07:58+00:00"
+    },
     "RDYrlhX278c": {
       "notified": false,
       "score": 5.26,
@@ -227,8 +237,8 @@
     },
     "aah9IxwEaG0": {
       "notified": true,
-      "score": 6.89,
-      "ts": "2026-12-23T21:53:01+00:00"
+      "score": 10.49,
+      "ts": "2026-12-24T09:07:58+00:00"
     },
     "avuWWSTMDVM": {
       "notified": true,
@@ -341,7 +351,7 @@
       "ts": "2026-12-18T14:39:58+00:00"
     }
   },
-  "last_heartbeat_ist_date": "2026-12-23",
-  "last_publish_utc": "2026-12-24T02:14:13+00:00",
+  "last_heartbeat_ist_date": "2026-12-24",
+  "last_publish_utc": "2026-12-24T09:07:58+00:00",
   "version": 2
 }
