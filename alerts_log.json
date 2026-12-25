@@ -1,16 +1,5 @@
 [
   {
-    "alerted_at": "2026-09-21T03:09:34.188727+00:00",
-    "channel": "Gagan Pratap Maths",
-    "is_own": false,
-    "video_id": "6mf2-ZNtiHg",
-    "title": "SSC CHSL 2025 Toppers के साथ Dance Party 🥰🔥 Gagan Pratap Sir #ssc #sscchsl2025 #dance #meetup",
-    "score": 4.67,
-    "views": 1509229,
-    "video_age_hours": 334.6,
-    "url": "https://www.youtube.com/watch?v=6mf2-ZNtiHg"
-  },
-  {
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Learn English with Nirbhay",
     "is_own": false,
@@ -4334,5 +4323,20 @@
     "published_at": "2026-12-24T07:11:47+00:00",
     "notified": true,
     "url": "https://www.youtube.com/watch?v=1YJBwb_mB68"
+  },
+  {
+    "time": "2026-12-25T21:49:19+00:00",
+    "channel": "Gagan Pratap Maths",
+    "channel_id": "UCS2rhpz4RJEmb9CV7TPzBIg",
+    "tier": "reference",
+    "video_id": "pRCOaFIhxJ0",
+    "title": "इतिहास में पहली बार 🔥 SSC & Railway के Batch कर दिए FREE 😱 नए साल का सबसे बड़ा Gift | Gagan Sir",
+    "score": 26.21,
+    "views": 524203,
+    "vph": 73803.7,
+    "age_hours": 7.1,
+    "published_at": "2026-12-25T14:43:10+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=pRCOaFIhxJ0"
   }
 ]
