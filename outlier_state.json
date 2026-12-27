@@ -200,11 +200,6 @@
       "score": 3.12,
       "ts": "2026-12-16T07:51:38+00:00"
     },
-    "Vn0okZOY110": {
-      "notified": false,
-      "score": 5.96,
-      "ts": "2026-10-28T16:47:52+00:00"
-    },
     "XrabG97Zvt4": {
       "notified": true,
       "score": 82.21,
@@ -367,6 +362,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-27",
-  "last_publish_utc": "2026-12-27T16:47:01+00:00",
+  "last_publish_utc": "2026-12-27T21:14:34+00:00",
   "version": 2
 }
