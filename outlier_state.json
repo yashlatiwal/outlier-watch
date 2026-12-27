@@ -305,6 +305,11 @@
       "score": 26.21,
       "ts": "2026-12-25T21:49:19+00:00"
     },
+    "pgRUeu_EZ8A": {
+      "notified": true,
+      "score": 9.12,
+      "ts": "2026-12-27T16:47:01+00:00"
+    },
     "pgWF1uSFG88": {
       "notified": false,
       "score": 7.04,
@@ -362,6 +367,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-27",
-  "last_publish_utc": "2026-12-27T09:48:35+00:00",
+  "last_publish_utc": "2026-12-27T16:47:01+00:00",
   "version": 2
 }
