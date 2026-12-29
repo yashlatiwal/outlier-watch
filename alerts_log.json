@@ -1,39 +1,6 @@
 [
   {
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Learn English with Nirbhay",
-    "is_own": false,
-    "video_id": "Wi6IxygCqYY",
-    "title": "SSC STENO 2026🔥| PREPOSITION | ALL 2025 Questions | MUST WATCH FOR STENOS | ‪@nirbhayenglish‬ |",
-    "score": 8.11,
-    "views": 12373,
-    "video_age_hours": 517.8,
-    "url": "https://www.youtube.com/watch?v=Wi6IxygCqYY"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Learn English with Nirbhay",
-    "is_own": false,
-    "video_id": "3KSJvdgIqtA",
-    "title": "SSC STENO 2026🔥| MOOD | ALL 2025 Questions | MUST WATCH FOR STENOS | ‪@nirbhayenglish‬ |",
-    "score": 5.9,
-    "views": 10280,
-    "video_age_hours": 590.8,
-    "url": "https://www.youtube.com/watch?v=3KSJvdgIqtA"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
-    "video_id": "SEO8Gma5WNc",
-    "title": "Mock Test -2 ssc cgl|ssc cgl exam date|ssc cgl pre|ssc cgl revision class|best teacher of english|",
-    "score": 8.1,
-    "views": 86853,
-    "video_age_hours": 59.5,
-    "url": "https://www.youtube.com/watch?v=SEO8Gma5WNc"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Aman sir English",
     "is_own": false,
     "video_id": "AGoOS4nq3Z8",
@@ -4358,5 +4325,50 @@
     "published_at": "2026-12-27T07:36:46+00:00",
     "notified": true,
     "url": "https://www.youtube.com/watch?v=pgRUeu_EZ8A"
+  },
+  {
+    "time": "2026-12-29T18:12:57+00:00",
+    "channel": "Apni Pariksha",
+    "channel_id": "UC-y-rBa2zPTPn5uDQ0AQ6uA",
+    "tier": "direct",
+    "video_id": "uQiXmtbfYLE",
+    "title": "SSC Stenographer 2026 Skill Test | How to Clear Steno Skill in First Attempt? #shorts #sscsteno",
+    "score": 2.72,
+    "views": 3558,
+    "vph": 296.4,
+    "age_hours": 12.0,
+    "published_at": "2026-12-29T06:12:47+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=uQiXmtbfYLE"
+  },
+  {
+    "time": "2026-12-29T18:12:57+00:00",
+    "channel": "QEng",
+    "channel_id": "UCI8eKDQTQLJFuhg48Kpo2KQ",
+    "tier": "reference",
+    "video_id": "U9VoP6kUHWA",
+    "title": "Cleft Sentences | 100 - Minute Masterclass | Advanced Grammar - 01 | QEng",
+    "score": 20.01,
+    "views": 5329,
+    "vph": 1132.1,
+    "age_hours": 4.7,
+    "published_at": "2026-12-29T13:30:32+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=U9VoP6kUHWA"
+  },
+  {
+    "time": "2026-12-29T18:12:57+00:00",
+    "channel": "Aman sir English",
+    "channel_id": "UCD_u3AOsgY6fFy61PEKoo4A",
+    "tier": "reference",
+    "video_id": "607WWDTN7ow",
+    "title": "Aman sir paid batch|Aman vashisht paid batch|gagan sir paid batch|best course for ssc cgl|ssc cgl ",
+    "score": 6.12,
+    "views": 37085,
+    "vph": 12056.0,
+    "age_hours": 3.1,
+    "published_at": "2026-12-29T15:08:24+00:00",
+    "notified": false,
+    "url": "https://www.youtube.com/watch?v=607WWDTN7ow"
   }
 ]
