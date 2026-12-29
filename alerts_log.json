@@ -3,28 +3,6 @@
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Aman sir English",
     "is_own": false,
-    "video_id": "AGoOS4nq3Z8",
-    "title": "Mock Test -1 ssc cgl|ssc cgl exam date|ssc cgl pre|ssc cgl revision class|best teacher of english|",
-    "score": 12.66,
-    "views": 244636,
-    "video_age_hours": 107.2,
-    "url": "https://www.youtube.com/watch?v=AGoOS4nq3Z8"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
-    "video_id": "rzFmOPJOOsU",
-    "title": "mock test for ssc cgl|ssc cgl exam date|ssc cgl pre|ssc cgl revision class|best teacher of english|",
-    "score": 3.23,
-    "views": 81182,
-    "video_age_hours": 139.4,
-    "url": "https://www.youtube.com/watch?v=rzFmOPJOOsU"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
     "video_id": "TJgOAusYUlo",
     "title": "Aman sir paid batch|Aman vashisht paid batch|gagan sir paid batch|best course for ssc cgl|ssc cgl ",
     "score": 5.02,
@@ -4370,5 +4348,35 @@
     "published_at": "2026-12-29T15:08:24+00:00",
     "notified": false,
     "url": "https://www.youtube.com/watch?v=607WWDTN7ow"
+  },
+  {
+    "time": "2026-12-29T23:51:03+00:00",
+    "channel": "Aman sir English",
+    "channel_id": "UCD_u3AOsgY6fFy61PEKoo4A",
+    "tier": "reference",
+    "video_id": "607WWDTN7ow",
+    "title": "Aman sir paid batch|Aman vashisht paid batch|gagan sir paid batch|best course for ssc cgl|ssc cgl ",
+    "score": 11.76,
+    "views": 89256,
+    "vph": 10246.5,
+    "age_hours": 8.7,
+    "published_at": "2026-12-29T15:08:24+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=607WWDTN7ow"
+  },
+  {
+    "time": "2026-12-29T23:51:03+00:00",
+    "channel": "Aman sir English",
+    "channel_id": "UCD_u3AOsgY6fFy61PEKoo4A",
+    "tier": "reference",
+    "video_id": "pgRUeu_EZ8A",
+    "title": "Vocab pro|vocab tricks|best vocab book|best vocabulary book|vocab mnemonics|best vocab book for ssc",
+    "score": 11.95,
+    "views": 310754,
+    "vph": 4837.5,
+    "age_hours": 64.2,
+    "published_at": "2026-12-27T07:36:46+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=pgRUeu_EZ8A"
   }
 ]

@@ -26,9 +26,9 @@
       "ts": "2026-11-29T11:29:05+00:00"
     },
     "607WWDTN7ow": {
-      "notified": false,
-      "score": 6.12,
-      "ts": "2026-12-29T18:12:57+00:00"
+      "notified": true,
+      "score": 11.76,
+      "ts": "2026-12-29T23:51:03+00:00"
     },
     "9Lv-Kjp5RK0": {
       "notified": true,
@@ -302,8 +302,8 @@
     },
     "pgRUeu_EZ8A": {
       "notified": true,
-      "score": 9.12,
-      "ts": "2026-12-27T16:47:01+00:00"
+      "score": 11.95,
+      "ts": "2026-12-29T23:51:03+00:00"
     },
     "pgWF1uSFG88": {
       "notified": false,
@@ -367,6 +367,6 @@
     }
   },
   "last_heartbeat_ist_date": "2026-12-29",
-  "last_publish_utc": "2026-12-29T18:12:57+00:00",
+  "last_publish_utc": "2026-12-29T23:51:03+00:00",
   "version": 2
 }
