@@ -3,17 +3,6 @@
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Aman sir English",
     "is_own": false,
-    "video_id": "TJgOAusYUlo",
-    "title": "Aman sir paid batch|Aman vashisht paid batch|gagan sir paid batch|best course for ssc cgl|ssc cgl ",
-    "score": 5.02,
-    "views": 188930,
-    "video_age_hours": 208.9,
-    "url": "https://www.youtube.com/watch?v=TJgOAusYUlo"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
     "video_id": "5yLGcCfZOec",
     "title": "CHSL result|chsl toppers|motivation for study|best strategy for ssc|best teacher of english|ssc cgl",
     "score": 4.2,
@@ -4378,5 +4367,20 @@
     "published_at": "2026-12-27T07:36:46+00:00",
     "notified": true,
     "url": "https://www.youtube.com/watch?v=pgRUeu_EZ8A"
+  },
+  {
+    "time": "2026-12-30T12:35:05+00:00",
+    "channel": "English With Rani Mam",
+    "channel_id": "UCvagVtkTsj3ASMTlhcIc-7A",
+    "tier": "reference",
+    "video_id": "zLxEh9vDqgM",
+    "title": "Rani Ma’am का New Year Surprise 2027 🎁 | Link is in the Description",
+    "score": 4.29,
+    "views": 26210,
+    "vph": 869.0,
+    "age_hours": 30.2,
+    "published_at": "2026-12-29T06:25:30+00:00",
+    "notified": false,
+    "url": "https://www.youtube.com/watch?v=zLxEh9vDqgM"
   }
 ]
