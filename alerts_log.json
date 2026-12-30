@@ -3,17 +3,6 @@
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Aman sir English",
     "is_own": false,
-    "video_id": "5yLGcCfZOec",
-    "title": "CHSL result|chsl toppers|motivation for study|best strategy for ssc|best teacher of english|ssc cgl",
-    "score": 4.2,
-    "views": 175367,
-    "video_age_hours": 231.7,
-    "url": "https://www.youtube.com/watch?v=5yLGcCfZOec"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
     "video_id": "TXQaZ-n8Auc",
     "title": "CHSL result|chsl toppers|motivation for study|best strategy for ssc|best teacher of english|ssc cgl",
     "score": 4.81,
@@ -4382,5 +4371,20 @@
     "published_at": "2026-12-29T06:25:30+00:00",
     "notified": false,
     "url": "https://www.youtube.com/watch?v=zLxEh9vDqgM"
+  },
+  {
+    "time": "2026-12-30T20:01:48+00:00",
+    "channel": "Aman sir English",
+    "channel_id": "UCD_u3AOsgY6fFy61PEKoo4A",
+    "tier": "reference",
+    "video_id": "HIjhMt-UNvw",
+    "title": "Vocab pro|vocab tricks|best vocab book|best vocabulary book|vocab mnemonics|best vocab book for ssc",
+    "score": 13.4,
+    "views": 154408,
+    "vph": 24748.5,
+    "age_hours": 6.2,
+    "published_at": "2026-12-30T13:47:28+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=HIjhMt-UNvw"
   }
 ]
