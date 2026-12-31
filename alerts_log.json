@@ -3,28 +3,6 @@
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Nimisha Bansal",
     "is_own": false,
-    "video_id": "_Qx0T3kemOs",
-    "title": "The Hindu Editorial Analysis | 19 Sep 2026 | Nimisha Bansal | Vocab, Grammar, Reading + Skimming",
-    "score": 7.12,
-    "views": 217883,
-    "video_age_hours": 47.4,
-    "url": "https://www.youtube.com/watch?v=_Qx0T3kemOs"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Nimisha Bansal",
-    "is_own": false,
-    "video_id": "A9yXSnJopqE",
-    "title": "The Hindu Editorial Analysis | 18 Sep 2026 | Nimisha Bansal | Vocab, Grammar, Reading + Skimming",
-    "score": 4.66,
-    "views": 214635,
-    "video_age_hours": 71.4,
-    "url": "https://www.youtube.com/watch?v=A9yXSnJopqE"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Nimisha Bansal",
-    "is_own": false,
     "video_id": "81nYkElRIO8",
     "title": "Happy Vishwakarma Puja 🙏✨         | Nimisha Bansal",
     "score": 3.92,
@@ -4390,5 +4368,35 @@
     "published_at": "2026-12-25T05:49:47+00:00",
     "notified": false,
     "url": "https://www.youtube.com/watch?v=cuscOeDiAVE"
+  },
+  {
+    "time": "2026-12-31T22:28:03+00:00",
+    "channel": "Unfilterd Banda SSC",
+    "channel_id": "UC2C3EyltgB4cJuWITC5uFxw",
+    "tier": "direct",
+    "video_id": "Km1MkwCxaVA",
+    "title": "🥇40 DICTATIONS = POWERFUL SKILL PRACTICE 🔥 | SSC STENO 2026",
+    "score": 11.53,
+    "views": 503,
+    "vph": 53.9,
+    "age_hours": 9.3,
+    "published_at": "2026-12-31T13:08:35+00:00",
+    "notified": true,
+    "url": "https://www.youtube.com/watch?v=Km1MkwCxaVA"
+  },
+  {
+    "time": "2026-12-31T22:28:03+00:00",
+    "channel": "English With Rani Mam",
+    "channel_id": "UCvagVtkTsj3ASMTlhcIc-7A",
+    "tier": "reference",
+    "video_id": "dk7adfh9WNc",
+    "title": "Rani Ma’am का New Year धमाका! 🔥 4 English Batches सिर्फ ₹??? में! | Link in Description 👇",
+    "score": 6.28,
+    "views": 30474,
+    "vph": 2581.7,
+    "age_hours": 11.8,
+    "published_at": "2026-12-31T10:39:49+00:00",
+    "notified": false,
+    "url": "https://www.youtube.com/watch?v=dk7adfh9WNc"
   }
 ]
