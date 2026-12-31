@@ -1,17 +1,6 @@
 [
   {
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Aman sir English",
-    "is_own": false,
-    "video_id": "TXQaZ-n8Auc",
-    "title": "CHSL result|chsl toppers|motivation for study|best strategy for ssc|best teacher of english|ssc cgl",
-    "score": 4.81,
-    "views": 248613,
-    "video_age_hours": 286.6,
-    "url": "https://www.youtube.com/watch?v=TXQaZ-n8Auc"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "Nimisha Bansal",
     "is_own": false,
     "video_id": "_Qx0T3kemOs",
@@ -4386,5 +4375,20 @@
     "published_at": "2026-12-30T13:47:28+00:00",
     "notified": true,
     "url": "https://www.youtube.com/watch?v=HIjhMt-UNvw"
+  },
+  {
+    "time": "2026-12-31T08:18:38+00:00",
+    "channel": "English With Rani Mam",
+    "channel_id": "UCvagVtkTsj3ASMTlhcIc-7A",
+    "tier": "reference",
+    "video_id": "cuscOeDiAVE",
+    "title": "Rani Ma’am का New Year Surprise 2027 🎁",
+    "score": 4.22,
+    "views": 49959,
+    "vph": 341.1,
+    "age_hours": 146.5,
+    "published_at": "2026-12-25T05:49:47+00:00",
+    "notified": false,
+    "url": "https://www.youtube.com/watch?v=cuscOeDiAVE"
   }
 ]
