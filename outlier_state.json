@@ -45,6 +45,11 @@
       "score": 2.55,
       "ts": "2026-12-24T09:07:58+00:00"
     },
+    "At85cogBYxs": {
+      "notified": true,
+      "score": 3.01,
+      "ts": "2027-01-01T11:38:00+00:00"
+    },
     "BJ57sqOmm2s": {
       "notified": true,
       "score": 10.79,
@@ -386,7 +391,7 @@
       "ts": "2026-12-18T14:39:58+00:00"
     }
   },
-  "last_heartbeat_ist_date": "2026-12-31",
-  "last_publish_utc": "2027-01-01T03:04:22+00:00",
+  "last_heartbeat_ist_date": "2027-01-01",
+  "last_publish_utc": "2027-01-01T11:38:00+00:00",
   "version": 2
 }
