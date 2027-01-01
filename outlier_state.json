@@ -261,9 +261,14 @@
       "ts": "2026-12-31T08:18:38+00:00"
     },
     "dk7adfh9WNc": {
-      "notified": false,
-      "score": 6.28,
-      "ts": "2026-12-31T22:28:03+00:00"
+      "notified": true,
+      "score": 8.35,
+      "ts": "2027-01-01T19:26:50+00:00"
+    },
+    "dn0-5Y_lBO4": {
+      "notified": true,
+      "score": 3.25,
+      "ts": "2027-01-01T19:26:50+00:00"
     },
     "fPuK6B8dspM": {
       "notified": true,
@@ -392,6 +397,6 @@
     }
   },
   "last_heartbeat_ist_date": "2027-01-01",
-  "last_publish_utc": "2027-01-01T11:38:00+00:00",
+  "last_publish_utc": "2027-01-01T19:26:50+00:00",
   "version": 2
 }
