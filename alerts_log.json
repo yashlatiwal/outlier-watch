@@ -1,17 +1,6 @@
 [
   {
     "alerted_at": "2026-09-21T03:16:34.881892+00:00",
-    "channel": "Nimisha Bansal",
-    "is_own": false,
-    "video_id": "xx-_O_DIywE",
-    "title": "300+ बच्चों की मुस्कान आज बच्चों के साथ Hanuman Ansh Movie देखने का मौका मिला | 🙏❤️ |Nimisha Bansal",
-    "score": 3.36,
-    "views": 301634,
-    "video_age_hours": 139.2,
-    "url": "https://www.youtube.com/watch?v=xx-_O_DIywE"
-  },
-  {
-    "alerted_at": "2026-09-21T03:16:34.881892+00:00",
     "channel": "English With Rani Mam",
     "is_own": false,
     "video_id": "zZc0Cl4BOUI",
@@ -4410,5 +4399,20 @@
     "published_at": "2026-12-31T10:39:49+00:00",
     "notified": true,
     "url": "https://www.youtube.com/watch?v=dk7adfh9WNc"
+  },
+  {
+    "time": "2027-01-02T00:53:22+00:00",
+    "channel": "Gagan Pratap Maths",
+    "channel_id": "UCS2rhpz4RJEmb9CV7TPzBIg",
+    "tier": "reference",
+    "video_id": "FiQ32oxODNA",
+    "title": "SelectionWay का Gift 3 😱 साल के आखिरी दिन सबसे बड़ा Surprise! 🎁 | 31 दिसंबर, 7 PM | Gagan Pratap Sir",
+    "score": 5.44,
+    "views": 1028547,
+    "vph": 31239.6,
+    "age_hours": 32.9,
+    "published_at": "2026-12-31T15:57:54+00:00",
+    "notified": false,
+    "url": "https://www.youtube.com/watch?v=FiQ32oxODNA"
   }
 ]
